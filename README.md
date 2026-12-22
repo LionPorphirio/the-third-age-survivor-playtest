@@ -1,8 +1,14 @@
 # The Third Age Survivor
 
-[**Jogar no navegador**](https://lionporphirio.github.io/the-third-age-survivor-playtest/) · [**Baixar para Windows x64**](https://github.com/LionPorphirio/the-third-age-survivor-playtest/releases/latest/download/TheThirdAgeSurvivor-Windows-x64.zip) · [Relatar um problema](https://github.com/LionPorphirio/the-third-age-survivor-playtest/issues/new)
+[**Jogar no navegador**](https://lionporphirio.github.io/the-third-age-survivor-playtest/?v=2) · [**Baixar para Windows x64**](https://github.com/LionPorphirio/the-third-age-survivor-playtest/releases/latest/download/TheThirdAgeSurvivor-Windows-x64.zip) · [Relatar um problema](https://github.com/LionPorphirio/the-third-age-survivor-playtest/issues/new)
 
 Sobreviva às hordas nas Planícies Cinzentas e no Bosque do Eclipse. Escolha uma partida de 3 ou 30 minutos. Quatro heróis começam disponíveis. Complete as missões de resgate para desbloquear Naira e Iria.
+
+## Teste 2 · Relíquias da Terceira Era
+
+Abra **Coleções e itens** para ver as armas, suas combinações e seis relíquias permanentes. No mapa, clique nas runas douradas para rastrear as relíquias. O Códice do Vigia libera o bestiário. A Coroa de Ferro libera o modo Cerco, com mais dificuldade e ouro em dobro.
+
+Toda fase começa com uma coleta e uma missão de resgate. Derrote capitães, sobreviva e some abates para abrir novas missões nas próximas partidas. As curas são mais raras e exigem aproximação.
 
 ## Como jogar
 
