@@ -1,12 +1,12 @@
 # The Third Age Survivor
 
-[**Jogar no navegador**](https://lionporphirio.github.io/the-third-age-survivor-playtest/?v=3) · [**Baixar para Windows x64**](https://github.com/LionPorphirio/the-third-age-survivor-playtest/releases/latest/download/TheThirdAgeSurvivor-Windows-x64.zip) · [Relatar um problema](https://github.com/LionPorphirio/the-third-age-survivor-playtest/issues/new)
+[**Jogar no navegador**](https://lionporphirio.github.io/the-third-age-survivor-playtest/?v=4) · [**Baixar para Windows x64**](https://github.com/LionPorphirio/the-third-age-survivor-playtest/releases/latest/download/TheThirdAgeSurvivor-Windows-x64.zip) · [Relatar um problema](https://github.com/LionPorphirio/the-third-age-survivor-playtest/issues/new)
 
 Sobreviva às hordas nas Planícies Cinzentas e no Bosque do Eclipse. Escolha uma partida de 3 ou 30 minutos. Quatro heróis começam disponíveis. Complete as missões de resgate para desbloquear Naira e Iria.
 
-## Teste 3 · Ícones clássicos
+## Teste 4 · A Oficina
 
-Os ícones coloridos da primeira edição voltaram às escolhas de nível, ao painel de combate e às coleções. Os baús também mostram o símbolo de cada prêmio.
+Explore o novo terreno das Planícies e do Bosque, acompanhe as missões nas cartas redesenhadas e veja as novas animações de combate e abertura de baús. A interface, as coleções, os efeitos dos supremos e os sons também foram atualizados.
 
 Abra **Coleções e itens** para ver as armas, suas combinações e seis relíquias permanentes. No mapa, clique nas runas douradas para rastrear as relíquias. O Códice do Vigia libera o bestiário. A Coroa de Ferro libera o modo Cerco, com mais dificuldade e ouro em dobro.
 
